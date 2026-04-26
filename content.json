@@ -1,0 +1,32 @@
+{
+  "name": "Sameen Afgan Restaurant",
+  "tagline": "Authentic Afghan flavors right here in St. Louis",
+  "about": "Welcome to Sameen Afghan Restaurant, your friendly neighborhood spot for a true taste of Afghanistan. We're proud to be part of the vibrant St. Louis community, serving up time-honored recipes with love. Whether you're craving hearty stews, flavorful kebabs, or delicate rice dishes, our kitchen is a place where tradition meets comfort. Come on in, pull up a chair, and let us share a delicious meal with you, just like family.",
+  "services": [
+    {
+      "name": "Authentic Afghan Cuisine",
+      "description": "Savor the rich and aromatic dishes of Afghanistan, prepared with fresh ingredients and traditional techniques."
+    },
+    {
+      "name": "Flavorful Kebabs",
+      "description": "Tender, marinated meats grilled to perfection, offering a classic and beloved Afghan culinary experience."
+    },
+    {
+      "name": "Family Dining",
+      "description": "Enjoy a warm and inviting atmosphere perfect for gathering with loved ones over a delicious meal."
+    }
+  ],
+  "phone": "",
+  "address": "4341 Manchester Avenue, Saint Louis, MO, 63110",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63110",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#4793ae",
+    "accent": "#1f54cc"
+  },
+  "recommended_domain": "sameenafganrestaurant.us",
+  "template": "bold"
+}
